@@ -3,7 +3,7 @@
 # STAGE 1: BUILD
 # ============================================================
 
-FROM maven:3.9.6-eclipse-temurin-17 AS build
+FROM maven:3.10.0-eclipse-temurin-27 AS build
 
 WORKDIR /app
 
